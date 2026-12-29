@@ -1,0 +1,106 @@
+// Kradha Security & Housekeeping Services — Local Development Schema (SQLite)
+// For PostgreSQL production deployments, copy prisma/schema.postgresql.prisma over this file
+// and update DATABASE_URL in .env.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              String     @id @default(cuid())
+  role            String     @default("CUSTOMER") // "CUSTOMER" | "ADMIN"
+  fullName        String
+  mobileNumber    String?    @unique // Normalized +91XXXXXXXXXX for customers
+  email           String?    @unique
+  city            String     @default("Kanpur")
+  companyName     String?
+  passwordHash    String?    // Only for ADMIN accounts (scrypt hash)
+  isPhoneVerified Boolean    @default(false)
+  isActive        Boolean    @default(true)
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  sessions        Session[]
+  enquiries       Enquiry[]
+  adminRemarks    EnquiryRemark[] @relation("AdminRemarks")
+}
+
+model OtpVerification {
+  id          String    @id @default(cuid())
+  phone       String
+  purpose     String    @default("AUTH") // "REGISTER" | "LOGIN"
+  codeHash    String
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(5)
+  expiresAt   DateTime
+  consumedAt  DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([phone, createdAt])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model Enquiry {
+  id                 String          @id @default(cuid())
+  referenceCode      String          @unique // e.g., KRD-2026-0001
+  customerId         String
+  customer           User            @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  customerName       String          // Snapshot from profile at submission time
+  mobileNumber       String          // Snapshot from profile at submission time
+  enquiryType        String          // "SECURITY" | "HOUSEKEEPING" | "BOTH"
+  companyName        String
+  requiredStaffCount Int
+  address            String
+  description        String
+  customerRemark     String?
+  status             String          @default("NEW") // "NEW" | "IN_PROGRESS" | "CONTACTED" | "COMPLETED"
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @updatedAt
+
+  remarks            EnquiryRemark[]
+
+  @@index([customerId])
+  @@index([status])
+  @@index([enquiryType])
+  @@index([createdAt])
+}
+
+model EnquiryRemark {
+  id        String   @id @default(cuid())
+  enquiryId String
+  enquiry   Enquiry  @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  adminId   String
+  admin     User     @relation("AdminRemarks", fields: [adminId], references: [id], onDelete: Cascade)
+  note      String
+  createdAt DateTime @default(now())
+
+  @@index([enquiryId])
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  fullName  String
+  phone     String
+  email     String?
+  subject   String
+  message   String
+  status    String   @default("NEW") // "NEW" | "REVIEWED" | "ARCHIVED"
+  createdAt DateTime @default(now())
+
+  @@index([status, createdAt])
+}

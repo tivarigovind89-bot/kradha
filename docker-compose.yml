@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: kradha-security-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kradha
+      POSTGRES_PASSWORD: kradha_dev_password_change_me
+      POSTGRES_DB: kradha_security
+    ports:
+      - "5432:5432"
+    volumes:
+      - kradha_pgdata:/var/lib/postgresql/data
+
+volumes:
+  kradha_pgdata:
