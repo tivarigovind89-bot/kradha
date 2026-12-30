@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { AdminDashboardClient } from "@/components/AdminDashboardClient";
@@ -6,7 +6,7 @@ import { AdminDashboardClient } from "@/components/AdminDashboardClient";
 export const metadata: Metadata = {
   title: "Admin Dashboard",
   description:
-    "Centralized customer and enquiry management dashboard for Kradha Security & Housekeeping Services.",
+    "Centralized customer and enquiry management dashboard for ADGF FORCES SECURITY PVT.LTD.",
 };
 
 export default async function AdminPage() {
@@ -27,3 +27,4 @@ export default async function AdminPage() {
     </div>
   );
 }
+

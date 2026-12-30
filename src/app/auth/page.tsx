@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { CheckCircle2, Lock, ShieldCheck } from "lucide-react";
@@ -8,7 +8,7 @@ import { getCurrentUser } from "@/lib/auth";
 export const metadata: Metadata = {
   title: "Customer Registration & OTP Login",
   description:
-    "Register or log in using SMS OTP verification to submit and track security and housekeeping staff enquiries with Kradha Security.",
+    "Register or log in using SMS OTP verification to submit and track security and housekeeping staff enquiries with ADGF FORCES.",
 };
 
 export default async function AuthPage() {
@@ -30,7 +30,7 @@ export default async function AuthPage() {
               Secure Registration &amp; OTP Verification
             </h1>
             <p className="mt-3 text-base leading-relaxed text-slate-600">
-              Create your Kradha Security &amp; Housekeeping Services account
+              Create your ADGF FORCES &amp; Housekeeping Services account
               once using mobile OTP verification to submit staffing enquiries
               and monitor updates directly from your customer dashboard.
             </p>
@@ -83,3 +83,4 @@ export default async function AuthPage() {
     </section>
   );
 }
+

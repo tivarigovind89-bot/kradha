@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+﻿import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth";
 import { getActiveSmsProvider, isSandboxOtpAllowed } from "@/lib/sms";
@@ -92,3 +92,4 @@ export async function GET() {
     },
   });
 }
+

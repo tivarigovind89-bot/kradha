@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -499,7 +499,7 @@ export function CustomerAuthPortal({ defaultTab = "register" }: { defaultTab?: A
               maxLength={6}
               required
               className="input-field text-center font-mono text-2xl font-bold tracking-[0.4em]"
-              placeholder="••••••"
+              placeholder="â€¢â€¢â€¢â€¢â€¢â€¢"
               value={otpCode}
               onChange={(e) =>
                 setOtpCode(e.target.value.replace(/\D/g, "").slice(0, 6))
@@ -545,9 +545,10 @@ export function CustomerAuthPortal({ defaultTab = "register" }: { defaultTab?: A
           href="/admin/login"
           className="font-semibold text-navy-800 hover:text-gold-700"
         >
-          Admin Portal Login →
+          Admin Portal Login â†’
         </Link>
       </div>
     </div>
   );
 }
+

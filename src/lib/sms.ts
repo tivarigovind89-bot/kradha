@@ -1,4 +1,4 @@
-export type SmsProviderName = "sandbox" | "msg91" | "fast2sms" | "twilio";
+﻿export type SmsProviderName = "sandbox" | "msg91" | "fast2sms" | "twilio";
 
 export interface SendOtpResult {
   provider: SmsProviderName;
@@ -106,7 +106,7 @@ export async function sendOtpSms(
     const body = new URLSearchParams({
       To: normalizedPhone,
       From: from,
-      Body: `Your Kradha Security & Housekeeping Services verification OTP is ${otpCode}. It expires in 5 minutes. Do not share this code.`,
+      Body: `Your ADGF FORCES SECURITY PVT.LTD verification OTP is ${otpCode}. It expires in 5 minutes. Do not share this code.`,
     });
     const auth = Buffer.from(`${sid}:${token}`).toString("base64");
     const res = await fetch(
@@ -150,3 +150,4 @@ export async function sendOtpSms(
       "Sandbox SMS mode active: OTP generated locally for testing (configure MSG91/Fast2SMS/Twilio for live SMS).",
   };
 }
+

@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowRight, Clock, MapPin, ShieldCheck } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/site-config";
 
@@ -15,7 +15,7 @@ export function OwnerProfileCard({
           <div className="relative h-full min-h-[340px] w-full overflow-hidden lg:min-h-[420px]">
             <img
               src={SITE_CONFIG.owner.photo}
-              alt={`${SITE_CONFIG.owner.name} — ${SITE_CONFIG.owner.designation}`}
+              alt={`${SITE_CONFIG.owner.name} â€” ${SITE_CONFIG.owner.designation}`}
               className="h-full w-full object-cover object-top"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/15 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-navy-900/50" />
@@ -41,7 +41,7 @@ export function OwnerProfileCard({
               {SITE_CONFIG.owner.name}
             </h3>
             <p className="mt-1 text-base font-semibold text-gold-400">
-              {SITE_CONFIG.owner.designation} · {SITE_CONFIG.owner.company}
+              {SITE_CONFIG.owner.designation} Â· {SITE_CONFIG.owner.company}
             </p>
           </div>
 
@@ -67,7 +67,7 @@ export function OwnerProfileCard({
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-4 w-4 text-gold-400" />
-              Direct Owner Oversight · 24×7 Support
+              Direct Owner Oversight Â· 24Ã—7 Support
             </span>
           </div>
 
@@ -87,3 +87,4 @@ export function OwnerProfileCard({
     </div>
   );
 }
+

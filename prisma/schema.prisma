@@ -1,29 +1,30 @@
-// Kradha Security & Housekeeping Services — Local Development Schema (SQLite)
-// For PostgreSQL production deployments, copy prisma/schema.postgresql.prisma over this file
-// and update DATABASE_URL in .env.
+// Kradha Security & Housekeeping Services — Production Schema (PostgreSQL)
+// To activate PostgreSQL: replace prisma/schema.prisma with this file,
+// set DATABASE_URL="postgresql://user:pass@host:5432/kradha_db", and run:
+//   npx prisma generate && npx prisma db push && npm run db:seed
 
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
 model User {
-  id              String     @id @default(cuid())
-  role            String     @default("CUSTOMER") // "CUSTOMER" | "ADMIN"
+  id              String          @id @default(cuid())
+  role            String          @default("CUSTOMER") // "CUSTOMER" | "ADMIN"
   fullName        String
-  mobileNumber    String?    @unique // Normalized +91XXXXXXXXXX for customers
-  email           String?    @unique
-  city            String     @default("Kanpur")
+  mobileNumber    String?         @unique
+  email           String?         @unique
+  city            String          @default("Kanpur")
   companyName     String?
-  passwordHash    String?    // Only for ADMIN accounts (scrypt hash)
-  isPhoneVerified Boolean    @default(false)
-  isActive        Boolean    @default(true)
-  createdAt       DateTime   @default(now())
-  updatedAt       DateTime   @updatedAt
+  passwordHash    String?
+  isPhoneVerified Boolean         @default(false)
+  isActive        Boolean         @default(true)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
 
   sessions        Session[]
   enquiries       Enquiry[]
@@ -33,7 +34,7 @@ model User {
 model OtpVerification {
   id          String    @id @default(cuid())
   phone       String
-  purpose     String    @default("AUTH") // "REGISTER" | "LOGIN"
+  purpose     String    @default("AUTH")
   codeHash    String
   attempts    Int       @default(0)
   maxAttempts Int       @default(5)
@@ -57,11 +58,11 @@ model Session {
 
 model Enquiry {
   id                 String          @id @default(cuid())
-  referenceCode      String          @unique // e.g., KRD-2026-0001
+  referenceCode      String          @unique
   customerId         String
   customer           User            @relation(fields: [customerId], references: [id], onDelete: Cascade)
-  customerName       String          // Snapshot from profile at submission time
-  mobileNumber       String          // Snapshot from profile at submission time
+  customerName       String
+  mobileNumber       String
   enquiryType        String          // "SECURITY" | "HOUSEKEEPING" | "BOTH"
   companyName        String
   requiredStaffCount Int

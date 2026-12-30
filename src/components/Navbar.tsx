@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -64,7 +64,7 @@ export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
             </span>
             <span className="hidden items-center gap-1.5 text-slate-300 lg:inline-flex">
               <ShieldCheck className="h-3.5 w-3.5 text-gold-400" />
-              24×7 Dispatch &amp; Site Supervision
+              24Ã—7 Dispatch &amp; Site Supervision
             </span>
           </div>
           <div className="flex items-center gap-5">
@@ -289,3 +289,4 @@ export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
     </header>
   );
 }
+

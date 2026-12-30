@@ -1,4 +1,4 @@
-import { z } from "zod";
+﻿import { z } from "zod";
 
 export const registerSchema = z.object({
   fullName: z
@@ -125,3 +125,4 @@ export const contactMessageSchema = z.object({
     .min(10, "Please enter your message (at least 10 characters).")
     .max(2000),
 });
+

@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import {
   ArrowRight,
   Building2,
@@ -43,7 +43,7 @@ export default function HomePage() {
         <div className="absolute inset-0">
           <img
             src="/images/hero-security-team.jpg"
-            alt="Trained uniformed security personnel of Kradha Security & Housekeeping Services"
+            alt="Trained uniformed security personnel of ADGF FORCES SECURITY PVT.LTD & Housekeeping Services"
             className="h-full w-full object-cover object-center opacity-75"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/80 to-navy-950/30" />
@@ -54,7 +54,7 @@ export default function HomePage() {
           <div className="max-w-2xl">
             <span className="section-eyebrow-dark">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Kanpur, Uttar Pradesh · 24×7 Manpower
+              Kanpur, Uttar Pradesh Â· 24Ã—7 Manpower
             </span>
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[54px]">
               Disciplined Security &amp;{" "}
@@ -112,7 +112,7 @@ export default function HomePage() {
       <section className="border-b border-slate-200 bg-navy-900 text-white">
         <div className="container-page grid grid-cols-2 divide-x divide-y divide-white/10 lg:grid-cols-4 lg:divide-y-0">
           {[
-            { value: "24×7", label: "Active Operations & Dispatch" },
+            { value: "24Ã—7", label: "Active Operations & Dispatch" },
             { value: "2 Divisions", label: "Security & Housekeeping Manpower" },
             { value: "100%", label: "Uniformed & Verified Screening" },
             { value: "Kanpur & UP", label: "Industrial & Commercial Coverage" },
@@ -254,7 +254,7 @@ export default function HomePage() {
               href="/about"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-gold-700"
             >
-              Meet Kradha Security
+              Meet ADGF FORCES SECURITY PVT.LTD
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -322,7 +322,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-elevated">
                 <img
                   src="/images/training-operations.jpg"
-                  alt="Kradha Security staff training and briefing"
+                  alt="ADGF FORCES SECURITY PVT.LTD staff training and briefing"
                   className="aspect-[16/10] w-full object-cover"
                 />
                 <div className="p-6">
@@ -417,3 +417,4 @@ export default function HomePage() {
     </>
   );
 }
+

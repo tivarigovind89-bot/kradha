@@ -1,4 +1,4 @@
-import { ArrowUpRight, MapPin, Navigation } from "lucide-react";
+﻿import { ArrowUpRight, MapPin, Navigation } from "lucide-react";
 import {
   SITE_CONFIG,
   getGoogleMapsDirectionsUrl,
@@ -50,7 +50,7 @@ export function KanpurMapSection({
 
       <div className={`relative w-full bg-slate-100 ${heightClass}`}>
         <iframe
-          title="Kradha Security & Housekeeping Services — Bada Chauraha Metro Station, Kanpur"
+          title="ADGF FORCES SECURITY PVT.LTD â€” Bada Chauraha Metro Station, Kanpur"
           src={getGoogleMapsEmbedUrl()}
           className="h-full w-full border-0"
           loading="lazy"
@@ -65,9 +65,10 @@ export function KanpurMapSection({
           {SITE_CONFIG.fullAddress}
         </span>
         <span className="font-mono text-[11px] text-slate-500">
-          GPS: {SITE_CONFIG.coordinates.lat}° N, {SITE_CONFIG.coordinates.lng}° E
+          GPS: {SITE_CONFIG.coordinates.lat}Â° N, {SITE_CONFIG.coordinates.lng}Â° E
         </span>
       </div>
     </div>
   );
 }
+

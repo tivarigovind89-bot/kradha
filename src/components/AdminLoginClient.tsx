@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -49,7 +49,7 @@ export function AdminLoginClient() {
           Admin Portal Sign In
         </h1>
         <p className="mt-1 text-sm text-slate-600">
-          Authorized owner &amp; operations access for Kradha Security &amp;
+          Authorized owner &amp; operations access for ADGF FORCES &amp;
           Housekeeping Services.
         </p>
       </div>
@@ -126,3 +126,4 @@ export function AdminLoginClient() {
     </div>
   );
 }
+

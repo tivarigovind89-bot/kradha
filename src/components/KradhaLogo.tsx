@@ -1,3 +1,4 @@
+﻿
 import { cn } from "@/lib/utils";
 
 interface KradhaLogoProps {
@@ -37,33 +38,36 @@ export function KradhaLogo({
           strokeWidth="1"
         />
         <path
-          d="M15 14V30M15 22.2L25.5 14M18.8 19.3L26 30"
+          d="M11.5 30L20 13L28.5 30M15 23.5H25"
           stroke="#DFB83E"
           strokeWidth="2.9"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
       </svg>
+
       <div className="flex flex-col leading-none">
         <span
           className={cn(
-            "font-display text-lg font-extrabold tracking-[0.06em]",
+            "font-display text-base font-extrabold tracking-[0.04em] whitespace-nowrap",
             isLight ? "text-navy-900" : "text-white"
           )}
         >
-          KRADHA
+          ADGF FORCES
         </span>
+
         {!compact && (
           <span
             className={cn(
-              "mt-0.5 text-[10px] font-semibold uppercase tracking-[0.14em]",
+              "mt-1 text-[9px] font-semibold uppercase tracking-[0.12em]",
               isLight ? "text-gold-700" : "text-gold-300"
             )}
           >
-            Security &amp; Housekeeping
+            SECURITY PVT.LTD
           </span>
         )}
       </div>
     </div>
   );
 }
+

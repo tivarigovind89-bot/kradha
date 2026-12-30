@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowRight, CheckCircle2, Clock } from "lucide-react";
 import type { ServiceOffering } from "@/lib/site-config";
 
@@ -55,3 +55,4 @@ export function ServiceCard({ service }: { service: ServiceOffering }) {
     </article>
   );
 }
+

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -20,7 +20,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Kradha Security & Housekeeping Services near Bada Chauraha Metro Station, Kanpur, Uttar Pradesh. Call, WhatsApp, or get Google Maps directions.",
+    "Contact ADGF FORCES SECURITY PVT.LTD near Bada Chauraha Metro Station, Kanpur, Uttar Pradesh. Call, WhatsApp, or get Google Maps directions.",
 };
 
 export default function ContactPage() {
@@ -106,7 +106,7 @@ export default function ContactPage() {
                       WhatsApp Enquiry
                     </p>
                     <p className="text-base font-bold text-emerald-950">
-                      Chat on WhatsApp →
+                      Chat on WhatsApp â†’
                     </p>
                   </div>
                 </a>
@@ -174,3 +174,4 @@ export default function ContactPage() {
     </>
   );
 }
+

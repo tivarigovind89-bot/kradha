@@ -1,4 +1,4 @@
-import {
+﻿import {
   SERVICE_BADGE_CLASSES,
   SERVICE_TYPE_LABELS,
   STATUS_BADGE_CLASSES,
@@ -31,3 +31,4 @@ export function ServiceTypeBadge({ type }: { type: string }) {
     </span>
   );
 }
+

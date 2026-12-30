@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import {
   ArrowUpRight,
   Clock,
@@ -127,7 +127,7 @@ export function Footer() {
                   href="/admin/login"
                   className="text-slate-500 transition hover:text-gold-300"
                 >
-                  Owner Admin Portal →
+                  Owner Admin Portal â†’
                 </Link>
               </li>
             </ul>
@@ -182,18 +182,18 @@ export function Footer() {
         <div className="mt-12 flex flex-col items-start justify-between gap-5 border-t border-white/10 pt-6 md:flex-row md:items-center md:pr-44">
           <div className="text-xs text-slate-400">
             <p>
-              © {year}{" "}
+              Â© {year}{" "}
               <span className="font-medium text-slate-200">
                 {SITE_CONFIG.name}
               </span>
               . All rights reserved.
             </p>
             <p className="mt-1 text-slate-500">
-              Kanpur, Uttar Pradesh, India · Owner: {SITE_CONFIG.owner.name}
+              Kanpur, Uttar Pradesh, India Â· Owner: {SITE_CONFIG.owner.name}
             </p>
           </div>
 
-          {/* Subtle Developer Credit — intentionally secondary in scale */}
+          {/* Subtle Developer Credit â€” intentionally secondary in scale */}
           <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-navy-900/70 px-3.5 py-2">
             <img
               src={SITE_CONFIG.developer.photo}
@@ -217,3 +217,4 @@ export function Footer() {
     </footer>
   );
 }
+

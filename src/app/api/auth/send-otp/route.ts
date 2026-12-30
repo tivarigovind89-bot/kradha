@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { sendOtpSchema } from "@/lib/validation";
 import { generateOtpCode, hashOtp, normalizeIndianPhone } from "@/lib/security";
@@ -109,3 +109,4 @@ export async function POST(request: NextRequest) {
     );
   }
 }
+

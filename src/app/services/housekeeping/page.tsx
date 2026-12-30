@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Phone, Sparkles } from "lucide-react";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -101,7 +101,7 @@ export default function HousekeepingPage() {
                 href="/enquiry?type=BOTH"
                 className="text-sm font-semibold text-navy-700 hover:text-gold-700"
               >
-                Combine with Security Guards →
+                Combine with Security Guards â†’
               </Link>
             </div>
           </div>
@@ -110,3 +110,4 @@ export default function HousekeepingPage() {
     </>
   );
 }
+

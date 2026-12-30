@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   description: SITE_CONFIG.description,
   keywords: [
-    "Kradha Security",
+    "ADGF FORCES SECURITY PVT.LTD",
     "Security Guard Services Kanpur",
     "Housekeeping Services Kanpur",
     "Factory Security Kanpur",
@@ -57,3 +57,4 @@ export default async function RootLayout({
     </html>
   );
 }
+

@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { registerSchema } from "@/lib/validation";
 import { generateOtpCode, hashOtp, normalizeIndianPhone } from "@/lib/security";
@@ -21,7 +21,7 @@ export async function POST(request: NextRequest) {
     const normalizedPhone = normalizeIndianPhone(parsed.data.mobileNumber);
     if (!normalizedPhone) {
       return NextResponse.json(
-        { error: "Please enter a valid 10-digit Indian mobile number (starting with 6–9)." },
+        { error: "Please enter a valid 10-digit Indian mobile number (starting with 6â€“9)." },
         { status: 400 }
       );
     }
@@ -144,3 +144,4 @@ export async function POST(request: NextRequest) {
     );
   }
 }
+

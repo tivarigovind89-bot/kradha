@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Phone, ShieldCheck } from "lucide-react";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -16,7 +16,7 @@ export default function SecurityGuardsPage() {
       <section className="relative overflow-hidden bg-navy-950 py-16 text-white sm:py-20">
         <img
           src="/images/industrial-security.jpg"
-          alt="Kradha Security guards on duty"
+          alt="ADGF FORCES guards on duty"
           className="absolute inset-0 h-full w-full object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/90 to-navy-950/60" />
@@ -101,7 +101,7 @@ export default function SecurityGuardsPage() {
                 href="/services/housekeeping"
                 className="text-sm font-semibold text-navy-700 hover:text-gold-700"
               >
-                Also need Housekeeping Staff? View Division →
+                Also need Housekeeping Staff? View Division â†’
               </Link>
             </div>
           </div>
@@ -110,3 +110,4 @@ export default function SecurityGuardsPage() {
     </>
   );
 }
+

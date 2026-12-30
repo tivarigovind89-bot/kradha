@@ -1,4 +1,4 @@
-import { cookies } from "next/headers";
+﻿import { cookies } from "next/headers";
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "./prisma";
 import { generateSessionToken, hashSessionToken } from "./security";
@@ -132,3 +132,4 @@ export async function destroyCurrentSession(): Promise<void> {
   const tokenHash = hashSessionToken(rawToken);
   await prisma.session.deleteMany({ where: { tokenHash } });
 }
+

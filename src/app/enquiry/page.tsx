@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { EnquiryFormClient } from "@/components/EnquiryFormClient";
@@ -6,7 +6,7 @@ import { EnquiryFormClient } from "@/components/EnquiryFormClient";
 export const metadata: Metadata = {
   title: "Submit Enquiry",
   description:
-    "Submit a security guard or housekeeping manpower enquiry to Kradha Security & Housekeeping Services, Kanpur.",
+    "Submit a security guard or housekeeping manpower enquiry to ADGF FORCES SECURITY PVT.LTD, Kanpur.",
 };
 
 export default async function SubmitEnquiryPage({
@@ -53,3 +53,4 @@ export default async function SubmitEnquiryPage({
     </section>
   );
 }
+

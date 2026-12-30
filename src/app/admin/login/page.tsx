@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { AdminLoginClient } from "@/components/AdminLoginClient";
 
 export const metadata: Metadata = {
   title: "Admin Login",
-  description: "Authorized administrator login portal for Kradha Security.",
+  description: "Authorized administrator login portal for ADGF FORCES.",
 };
 
 export default async function AdminLoginPage() {
@@ -20,3 +20,4 @@ export default async function AdminLoginPage() {
     </section>
   );
 }
+

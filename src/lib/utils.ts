@@ -1,4 +1,4 @@
-import { clsx, type ClassValue } from "clsx";
+﻿import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
 export function cn(...inputs: ClassValue[]) {
@@ -54,3 +54,4 @@ export function formatDateTime(date: string | Date): string {
 export function formatEnquiryReference(sequenceNumber: number, year = new Date().getFullYear()): string {
   return `KRD-${year}-${String(sequenceNumber).padStart(4, "0")}`;
 }
+

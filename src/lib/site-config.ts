@@ -1,7 +1,7 @@
-export const SITE_CONFIG = {
-  name: "Kradha Security & Housekeeping Services",
-  shortName: "Kradha Security",
-  monogram: "K",
+﻿export const SITE_CONFIG = {
+  name: "ADGF FORCES SECURITY PVT.LTD",
+  shortName: "ADGF FORCES",
+  monogram: "A",
   tagline: "Disciplined Protection. Spotless Spaces.",
   description:
     "Professional security guard services and industrial & commercial housekeeping manpower across Kanpur, Uttar Pradesh. Verified personnel, 24/7 operational supervision, and rapid deployment.",
@@ -18,28 +18,28 @@ export const SITE_CONFIG = {
     lat: 26.47232,
     lng: 80.35125,
   },
-  officeHours: "Mon – Sat: 9:00 AM – 7:00 PM | Dispatch Desk: 24×7",
+  officeHours: "Mon â€“ Sat: 9:00 AM â€“ 7:00 PM | Dispatch Desk: 24Ã—7",
   phone: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 83185 52847",
   phoneHref: `tel:${(process.env.NEXT_PUBLIC_COMPANY_PHONE || "+918318552847").replace(/[^\d+]/g, "")}`,
   whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918318552847").replace(/\D/g, ""),
   email: process.env.NEXT_PUBLIC_COMPANY_EMAIL || "kfmsservice@gmail.com",
   googleMapsApiKey: process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || "",
-  owner: {
+    owner: {
     name: "Abhishek Tiwari",
     designation: "Founder & Owner",
-    company: "Kradha Security & Housekeeping Services",
+    company: "ADGF FORCES SECURITY PVT.LTD",
     location: "Kanpur, Uttar Pradesh",
     photo: "/images/owner-abhishek.jpg",
-    bio: "Founded with a clear commitment to disciplined manpower, reliable supervision, and ethical workforce management in Kanpur. Under Abhishek Tiwari's direct leadership, Kradha Security & Housekeeping Services partners with factories, corporate offices, commercial buildings, and residential societies to deliver dependable protection and spotless facility upkeep around the clock.",
-    quote:
-      "Security and cleanliness are the quiet foundations of every successful workplace. Every guard and housekeeping associate we deploy carries our personal accountability.",
+    bio: "Founded with a clear commitment to disciplined manpower, reliable supervision, and ethical workforce management in Kanpur. Under Abhishek Tiwari's direct leadership, ADGF FORCES SECURITY PVT.LTD partners with factories, corporate offices, commercial buildings, and residential societies to deliver dependable protection and spotless facility upkeep around the clock.",
+    quote: "Security and cleanliness are the quiet foundations of every successful workplace. Every guard and housekeeping associate we deploy carries our personal accountability.",
   },
   developer: {
     name: "Harsh Tiwari",
     designation: "Website Developer",
     photo: "/images/developer-harsh.jpg",
-    note: "Designed and engineered the official Kradha Security & Housekeeping Services web platform, customer OTP enquiry portal, and centralized admin dashboard.",
+    note: "Designed and engineered the official ADGF FORCES SECURITY PVT.LTD web platform, customer OTP enquiry portal, and centralized admin dashboard.",
   },
+   
   serviceAreas: [
     "Bada Chauraha & Civil Lines",
     "Panki Industrial Area",
@@ -85,7 +85,7 @@ export function getGoogleMapsSearchUrl(): string {
 
 export function getWhatsAppUrl(customMessage?: string): string {
   const defaultMsg =
-    "Hello Kradha Security & Housekeeping Services, I would like to enquire about security guard / housekeeping staff in Kanpur.";
+    "Hello ADGF FORCES SECURITY PVT.LTD, I would like to enquire about security guard / housekeeping staff in Kanpur.";
   const text = encodeURIComponent(customMessage || defaultMsg);
   return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${text}`;
 }
@@ -116,7 +116,7 @@ export const SECURITY_SERVICES: ServiceOffering[] = [
       "Fire-safety readiness & emergency response drills",
       "Dedicated site supervisor & relief replacement",
     ],
-    shifts: "8-hr / 12-hr / 24×7 Rotation",
+    shifts: "8-hr / 12-hr / 24Ã—7 Rotation",
   },
   {
     slug: "office-commercial-security",
@@ -132,7 +132,7 @@ export const SECURITY_SERVICES: ServiceOffering[] = [
       "CCTV monitoring room & parking discipline support",
       "Professional client communication etiquette",
     ],
-    shifts: "Day, Evening & 24×7 Coverage",
+    shifts: "Day, Evening & 24Ã—7 Coverage",
   },
   {
     slug: "residential-society-security",
@@ -143,12 +143,12 @@ export const SECURITY_SERVICES: ServiceOffering[] = [
       "Trustworthy, attentive gatekeepers and patrol guards dedicated to protecting families, verifying delivery partners and domestic visitors, managing parking, and securing common amenities day and night.",
     image: "/images/hero-security-team.jpg",
     highlights: [
-      "24×7 main gate verification & intercom coordination",
+      "24Ã—7 main gate verification & intercom coordination",
       "Delivery, cab & vendor entry tracking logs",
       "Night patrolling of towers, basements & boundaries",
       "Polite, family-friendly resident assistance",
     ],
-    shifts: "24×7 Dedicated Society Roster",
+    shifts: "24Ã—7 Dedicated Society Roster",
   },
   {
     slug: "trained-verified-personnel",
@@ -223,7 +223,7 @@ export const HOUSEKEEPING_SERVICES: ServiceOffering[] = [
     title: "Commercial Building Maintenance & Cleaning Staff",
     shortTitle: "Building Maintenance Staff",
     description:
-      "Integrated cleaning and facility upkeep teams for multi-floor complexes, shopping plazas, banks, coaching institutes, and hospitals — keeping lobbies, staircases, elevators, and exteriors spotless.",
+      "Integrated cleaning and facility upkeep teams for multi-floor complexes, shopping plazas, banks, coaching institutes, and hospitals â€” keeping lobbies, staircases, elevators, and exteriors spotless.",
     image: "/images/training-operations.jpg",
     highlights: [
       "Common area, corridor, staircase & lift cleaning",
@@ -234,3 +234,4 @@ export const HOUSEKEEPING_SERVICES: ServiceOffering[] = [
     shifts: "7-Day Commercial Coverage",
   },
 ];
+

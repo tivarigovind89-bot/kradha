@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -77,7 +77,7 @@ export function EnquiryFormClient({
   }
 
   if (created) {
-    const waText = `Hello Kradha Security & Housekeeping Services, I just submitted Enquiry Ref: ${created.referenceCode} for ${SERVICE_TYPE_LABELS[created.enquiryType]} (${created.requiredStaffCount} staff) at ${created.companyName}.`;
+    const waText = `Hello ADGF FORCES SECURITY PVT.LTD, I just submitted Enquiry Ref: ${created.referenceCode} for ${SERVICE_TYPE_LABELS[created.enquiryType]} (${created.requiredStaffCount} staff) at ${created.companyName}.`;
     return (
       <div className="mx-auto max-w-2xl rounded-2xl border border-emerald-200 bg-white p-8 text-center shadow-elevated sm:p-10">
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
@@ -292,7 +292,7 @@ export function EnquiryFormClient({
           required
           rows={4}
           className="input-field resize-none"
-          placeholder="Describe shift timings (8-hr/12-hr/24×7), site type (factory, office, society), start date, and duties..."
+          placeholder="Describe shift timings (8-hr/12-hr/24Ã—7), site type (factory, office, society), start date, and duties..."
           value={form.description}
           onChange={(e) => setForm({ ...form, description: e.target.value })}
         />
@@ -337,3 +337,5 @@ export function EnquiryFormClient({
     </form>
   );
 }
+
+

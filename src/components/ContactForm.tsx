@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { CheckCircle2, Loader2, Send } from "lucide-react";
@@ -49,7 +49,7 @@ export function ContactForm() {
           Message Received
         </h3>
         <p className="mt-2 text-sm text-emerald-800">
-          Thank you for reaching out to Kradha Security &amp; Housekeeping
+          Thank you for reaching out to ADGF FORCES &amp; Housekeeping
           Services. Our Kanpur office will contact you shortly.
         </p>
         <button
@@ -178,3 +178,4 @@ export function ContactForm() {
     </form>
   );
 }
+

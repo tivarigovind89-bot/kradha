@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Layers, ShieldCheck, Sparkles } from "lucide-react";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -42,7 +42,7 @@ export default function ServicesOverviewPage() {
         <div className="container-page">
           <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="section-eyebrow">Division A · Protection</span>
+              <span className="section-eyebrow">Division A Â· Protection</span>
               <h2 className="mt-3 font-display text-2xl font-bold text-navy-900 sm:text-3xl">
                 Security Guard Services
               </h2>
@@ -68,7 +68,7 @@ export default function ServicesOverviewPage() {
         <div className="container-page">
           <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="section-eyebrow">Division B · Facility Care</span>
+              <span className="section-eyebrow">Division B Â· Facility Care</span>
               <h2 className="mt-3 font-display text-2xl font-bold text-navy-900 sm:text-3xl">
                 Housekeeping Services
               </h2>
@@ -135,3 +135,4 @@ export default function ServicesOverviewPage() {
     </>
   );
 }
+

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -36,7 +36,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Owner Profile — Prominent */}
+      {/* Owner Profile â€” Prominent */}
       <section className="bg-white py-14 sm:py-20">
         <div className="container-page">
           <div className="mb-8 max-w-2xl">
@@ -68,9 +68,9 @@ export default function AboutPage() {
                 Discipline, Integrity &amp; Cleanliness on Every Duty Post
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-                Every client site — whether a high-output industrial plant in
+                Every client site â€” whether a high-output industrial plant in
                 Panki, a multi-storey office near Civil Lines, or a gated
-                residential society in Swaroop Nagar — deserves punctual staff
+                residential society in Swaroop Nagar â€” deserves punctual staff
                 who take pride in their uniform and duties.
               </p>
 
@@ -156,13 +156,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Secondary Developer Credit Section — Intentionally tasteful & smaller than Owner Profile */}
+      {/* Secondary Developer Credit Section â€” Intentionally tasteful & smaller than Owner Profile */}
       <section className="border-t border-slate-200 bg-slate-50 py-10">
         <div className="container-page">
           <div className="mx-auto flex max-w-2xl flex-col items-center gap-4 rounded-xl border border-slate-200 bg-white px-6 py-5 text-center sm:flex-row sm:text-left">
             <img
               src={SITE_CONFIG.developer.photo}
-              alt={`${SITE_CONFIG.developer.name} — ${SITE_CONFIG.developer.designation}`}
+              alt={`${SITE_CONFIG.developer.name} â€” ${SITE_CONFIG.developer.designation}`}
               className="h-16 w-16 shrink-0 rounded-full border-2 border-slate-200 object-cover object-top"
             />
             <div className="flex-1">
@@ -173,7 +173,7 @@ export default function AboutPage() {
               <h3 className="mt-0.5 font-display text-base font-bold text-navy-900">
                 {SITE_CONFIG.developer.name}{" "}
                 <span className="font-medium text-slate-500">
-                  · {SITE_CONFIG.developer.designation}
+                  Â· {SITE_CONFIG.developer.designation}
                 </span>
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
@@ -186,3 +186,4 @@ export default function AboutPage() {
     </>
   );
 }
+

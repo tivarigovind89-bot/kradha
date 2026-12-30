@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { verifyOtpSchema } from "@/lib/validation";
 import { normalizeIndianPhone, verifyOtpHash } from "@/lib/security";
@@ -88,7 +88,7 @@ export async function POST(request: NextRequest) {
           error:
             remaining > 0
               ? `Incorrect OTP. ${remaining} attempt(s) remaining.`
-              : "Incorrect OTP. Maximum attempts reached — please request a new OTP.",
+              : "Incorrect OTP. Maximum attempts reached â€” please request a new OTP.",
         },
         { status: 400 }
       );
@@ -131,3 +131,4 @@ export async function POST(request: NextRequest) {
     );
   }
 }
+

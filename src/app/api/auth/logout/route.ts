@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { clearSessionCookie, destroyCurrentSession } from "@/lib/auth";
 
 export async function POST(request: NextRequest) {
@@ -14,3 +14,4 @@ export async function POST(request: NextRequest) {
     return response;
   }
 }
+

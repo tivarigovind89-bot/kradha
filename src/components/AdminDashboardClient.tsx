@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
@@ -498,7 +498,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                 {navItems.find((i) => i.id === tab)?.label}
               </h1>
               <p className="hidden text-xs text-slate-500 sm:block">
-                Kradha Security &amp; Housekeeping Services · Kanpur Operations
+                ADGF FORCES &amp; Housekeeping Services Â· Kanpur Operations
               </p>
             </div>
           </div>
@@ -535,7 +535,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                     value:
                       overview.stats.inProgressEnquiries +
                       overview.stats.contactedEnquiries,
-                    sub: `${overview.stats.inProgressEnquiries} in progress · ${overview.stats.contactedEnquiries} contacted`,
+                    sub: `${overview.stats.inProgressEnquiries} in progress Â· ${overview.stats.contactedEnquiries} contacted`,
                     accent: "border-t-amber-500",
                   },
                   {
@@ -642,7 +642,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                     onClick={() => setTab("enquiries")}
                     className="text-xs font-semibold text-gold-700 hover:text-gold-600"
                   >
-                    Manage All Enquiries →
+                    Manage All Enquiries â†’
                   </button>
                 </div>
                 <div className="overflow-x-auto">
@@ -863,12 +863,12 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                               <p className="font-medium text-slate-800">
                                 {formatPhoneDisplay(c.mobileNumber)}
                               </p>
-                              <p className="text-xs text-slate-500">{c.email || "—"}</p>
+                              <p className="text-xs text-slate-500">{c.email || "â€”"}</p>
                             </td>
                             <td className="px-4 py-3.5">
                               <p className="text-slate-800">{c.city}</p>
                               <p className="text-xs text-slate-500">
-                                {c.companyName || "—"}
+                                {c.companyName || "â€”"}
                               </p>
                             </td>
                             <td className="px-4 py-3.5">
@@ -952,9 +952,9 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                           </span>
                         </div>
                         <p className="mt-1 text-xs text-slate-500">
-                          From <strong className="text-slate-800">{msg.fullName}</strong> ·{" "}
+                          From <strong className="text-slate-800">{msg.fullName}</strong> Â·{" "}
                           {msg.phone}
-                          {msg.email ? ` · ${msg.email}` : ""} ·{" "}
+                          {msg.email ? ` Â· ${msg.email}` : ""} Â·{" "}
                           {formatDateTime(msg.createdAt)}
                         </p>
                       </div>
@@ -1042,10 +1042,10 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                   Production Go-Live Checklist
                 </h2>
                 <ul className="mt-3 space-y-2 text-xs leading-relaxed text-slate-700 sm:text-sm">
-                  <li>• Update <code>NEXT_PUBLIC_COMPANY_PHONE</code>, WhatsApp &amp; email in <code>.env</code>.</li>
-                  <li>• Change <code>ADMIN_PASSWORD</code>, <code>SESSION_SECRET</code> &amp; <code>OTP_SECRET</code>.</li>
-                  <li>• Set <code>SMS_PROVIDER</code> to <code>msg91</code>, <code>fast2sms</code>, or <code>twilio</code> with API keys and set <code>ALLOW_SANDBOX_OTP=&quot;false&quot;</code>.</li>
-                  <li>• Switch <code>prisma/schema.prisma</code> to <code>schema.postgresql.prisma</code> when deploying with PostgreSQL.</li>
+                  <li>â€¢ Update <code>NEXT_PUBLIC_COMPANY_PHONE</code>, WhatsApp &amp; email in <code>.env</code>.</li>
+                  <li>â€¢ Change <code>ADMIN_PASSWORD</code>, <code>SESSION_SECRET</code> &amp; <code>OTP_SECRET</code>.</li>
+                  <li>â€¢ Set <code>SMS_PROVIDER</code> to <code>msg91</code>, <code>fast2sms</code>, or <code>twilio</code> with API keys and set <code>ALLOW_SANDBOX_OTP=&quot;false&quot;</code>.</li>
+                  <li>â€¢ Switch <code>prisma/schema.prisma</code> to <code>schema.postgresql.prisma</code> when deploying with PostgreSQL.</li>
                 </ul>
               </div>
             </div>
@@ -1131,7 +1131,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                     </a>
                     <a
                       href={getWhatsAppUrl(
-                        `Hello ${selectedEnquiry.customerName}, regarding your enquiry ${selectedEnquiry.referenceCode} with Kradha Security & Housekeeping Services.`
+                        `Hello ${selectedEnquiry.customerName}, regarding your enquiry ${selectedEnquiry.referenceCode} with ADGF FORCES SECURITY PVT.LTD.`
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1191,7 +1191,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
               {/* Internal Admin Remarks */}
               <div className="border-t border-slate-200 pt-5">
                 <h3 className="text-xs font-bold uppercase tracking-wider text-navy-900">
-                  Internal Admin Remarks (Private — Not Shown to Customer)
+                  Internal Admin Remarks (Private â€” Not Shown to Customer)
                 </h3>
 
                 <form onSubmit={handleAddRemark} className="mt-3 flex gap-2">
@@ -1229,7 +1229,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                       >
                         <p className="text-sm text-slate-800">{r.note}</p>
                         <p className="mt-1 text-[11px] text-slate-500">
-                          {r.admin.fullName} · {formatDateTime(r.createdAt)}
+                          {r.admin.fullName} Â· {formatDateTime(r.createdAt)}
                         </p>
                       </div>
                     ))
@@ -1267,7 +1267,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                   {formatPhoneDisplay(selectedCustomerHistory.customer.mobileNumber)}
                 </p>
                 <p className="mt-1">
-                  <strong>City:</strong> {selectedCustomerHistory.customer.city} ·{" "}
+                  <strong>City:</strong> {selectedCustomerHistory.customer.city} Â·{" "}
                   <strong>Registered:</strong>{" "}
                   {formatDate(selectedCustomerHistory.customer.createdAt)}
                 </p>
@@ -1293,7 +1293,7 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
                       <StatusBadge status={e.status} />
                     </div>
                     <p className="mt-1.5 text-xs font-semibold text-gold-700">
-                      {SERVICE_TYPE_LABELS[e.enquiryType]} · {e.requiredStaffCount} staff
+                      {SERVICE_TYPE_LABELS[e.enquiryType]} Â· {e.requiredStaffCount} staff
                     </p>
                     <p className="mt-2 text-xs leading-relaxed text-slate-700">
                       {e.description}
@@ -1407,3 +1407,4 @@ export function AdminDashboardClient({ admin }: { admin: AdminUser }) {
     </div>
   );
 }
+
